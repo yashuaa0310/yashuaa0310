@@ -3,7 +3,6 @@
 **First-year engineering student.**
 I build apps and websites from my ideas — and I'm learning to code properly, one day at a time.
 
-🌐 Portfolio: https://yash-ijage.netlify.app
 📧 yashijage20@gmail.com
 📸 Instagram: [@wzz.yashh_1507](https://instagram.com/wzz.yashh_1507)
 
