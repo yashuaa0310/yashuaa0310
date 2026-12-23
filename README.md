@@ -1,6 +1,6 @@
 # Yash Ijage 👋
 
-**First-year engineering student from Akola, Maharashtra, India.**
+**First-year engineering student.**
 I build apps and websites from my ideas — and I'm learning to code properly, one day at a time.
 
 🌐 Portfolio: https://yash-ijage.netlify.app
@@ -29,4 +29,4 @@ Python · Web development · AI/ML basics · Building real products
 Work at Google/Microsoft — or build my own. ₹30+ LPA is the target, skills are the road.
 
 ---
-*Yash Ijage · Akola, India · Engineering student & builder*
+*Yash Ijage · Engineering student & builder*
