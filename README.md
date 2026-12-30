@@ -3,6 +3,7 @@
 **First-year engineering student.**
 I build apps and websites from my ideas — and I'm learning to code properly, one day at a time.
 
+🌐 Portfolio: https://yashuaa0310.github.io/
 📧 yashijage20@gmail.com
 📸 Instagram: [@wzz.yashh_1507](https://instagram.com/wzz.yashh_1507)
 
@@ -10,6 +11,7 @@ I build apps and websites from my ideas — and I'm learning to code properly, o
 
 ### 💖 Astute
 A private couples app disguised as an AI assistant. Type the secret code and it opens a private space for two: real chat, voice/video calls, interactive touch backgrounds, custom photo/video background, games, watch-together, shared album.
+- Live: https://yashuaa0310.github.io/astute/
 - Code: https://github.com/yashuaa0310/astute
 
 ### 🌌 What If Ultimate
